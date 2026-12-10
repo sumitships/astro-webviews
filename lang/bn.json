@@ -1,0 +1,13 @@
+{
+  "h1a": "Emergency Session",
+  "h1b": "ON রাখুন",
+  "c1": "একটাই toggle",
+  "c2": "বেশি trust",
+  "c3": "বেশি আয়",
+  "bt": "ON রাখুন, তারপর",
+  "b1": "Emergency-তে পুরনো users আপনাকে <em>offline থাকলেও</em> call করতে পারবেন।",
+  "b2": "আপনি তাদের help করেন। <em>তারা আপনাকে trust করে।</em>",
+  "b3": "বেশি trust = বেশি sessions = <em>বেশি আয়</em>.",
+  "es": "Call এলে",
+  "ep": "Emergency Session-এর calls <em>ধরুন</em>."
+}
