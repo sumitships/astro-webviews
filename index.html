@@ -22,30 +22,20 @@ body.indic h1,body.indic .b p,body.indic .end p,body.indic .tag span,body.indic 
 <main>
 
 <style>
-.hero{position:relative;padding:calc(12px + env(safe-area-inset-top)) 18px 92px;color:#fff;background:radial-gradient(120% 80% at 90% 0%,#FF9A4D 0%,transparent 55%),linear-gradient(160deg,#F26B1D 0%,#D9480F 55%,#A93405 100%);overflow:hidden;border-radius:0 0 28px 28px}
+.hero{position:relative;padding:calc(30px + env(safe-area-inset-top)) 18px 92px;color:#fff;background:radial-gradient(120% 80% at 90% 0%,#FF9A4D 0%,transparent 55%),linear-gradient(160deg,#F26B1D 0%,#D9480F 55%,#A93405 100%);overflow:hidden;border-radius:0 0 28px 28px}
 .stars{position:absolute;inset:0;pointer-events:none}
 .stars i{position:absolute;border-radius:50%;background:#fff;opacity:.7;animation:tw 3s ease-in-out infinite}
 @keyframes tw{50%{opacity:.15;transform:scale(.6)}}
 .wheel{position:absolute;right:-60px;top:20px;width:200px;height:200px;opacity:.13;animation:spin 60s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.bar{position:relative;display:flex;align-items:center;justify-content:space-between}
-.back{width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;display:grid;place-items:center;cursor:pointer}
-.back svg{width:18px;height:18px}
-.pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);padding:5px 11px;border-radius:99px;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.pill b{width:6px;height:6px;border-radius:50%;background:#7CFFB2;box-shadow:0 0 0 3px rgba(124,255,178,.3)}
 .hero h1{position:relative;font-size:clamp(28px,8.4vw,36px);line-height:1.12;font-weight:800;letter-spacing:-.035em;margin:14px 0 10px}
 .hero h1 em{font-style:normal;background:#fff;color:var(--o2);padding:0 9px;border-radius:9px;display:inline-block;transform:rotate(-2deg);margin-top:3px}
 .tag{position:relative;display:flex;gap:6px;flex-wrap:wrap}
 .tag span{font-size:12px;font-weight:600;background:rgba(0,0,0,.14);padding:5px 11px;border-radius:99px}
-.back:focus-visible{outline:3px solid #FFB68F;outline-offset:2px}
 </style>
 <header class="hero">
   <div class="stars" id="stars"></div>
   <svg class="wheel" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="1.5"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="30"/><g id="spokes"></g></svg>
-  <div class="bar">
-    <button class="back" id="backBtn" type="button" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <div class="pill"><b></b>AstroLokal Experts</div>
-  </div>
   <h1><span data-i="h1a">Keep Emergency</span> <em data-i="h1b">Session ON</em></h1>
   <div class="tag"><span data-i="c1">One toggle</span><span data-i="c2">More trust</span><span data-i="c3">More money</span></div>
 </header>
@@ -162,10 +152,6 @@ body.has-sw{padding-bottom:64px}
   for(var k=0;k<12;k++){var a=k*Math.PI/6;h+='<line x1="'+(100+30*Math.cos(a))+'" y1="'+(100+30*Math.sin(a))+'" x2="'+(100+96*Math.cos(a))+'" y2="'+(100+96*Math.sin(a))+'"/>';}
   g.innerHTML=h;
 
-  // ---- webview hook: replace with your app's close call ----
-  document.getElementById('backBtn').addEventListener('click',function(){
-    try{if(window.AndroidBridge&&window.AndroidBridge.close){window.AndroidBridge.close();return;}if(history.length>1)history.back();}catch(e){}
-  });
 
   // ---- language ----
   // Pick with ?lang=hi|ta|te|ml|mr|bn|en  (or #hi). Default: hi.

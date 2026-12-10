@@ -29,5 +29,3 @@ Change only the files in `lang/`. Keys are the same in every file. `<em>...</em>
 ## Add a language
 Add `lang/xx.json`, then add `xx` to `LANGS` (and `FONTS` if it needs a non-Latin font) in the script at the bottom of `index.html`.
 
-## App hook
-The back arrow calls `window.AndroidBridge.close()` if present, else `history.back()`. Replace with your app's real close call.
